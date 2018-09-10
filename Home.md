@@ -61,3 +61,5 @@ OPTIONS         top
 
            This command is primarily used by the
            systemd-machine-id-commit.service(8) early boot service.
+
+![system](https://github.com/vismaygunda/Unix-and-Shell-Programming-16CS33/blob/master/system.png)
